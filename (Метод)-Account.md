@@ -8,13 +8,14 @@ _**Используйте REST API для получения информаци�
 #### Get account info
 
 <details>
- <summary><code>GET</code> <code><b>/v1/account/info/:login</b></code> <code>(Возвращает информацию об игроке)</code></summary>
+ <summary><code>POST</code> <code><b>/v1/account/info/:login</b></code> <code>(Возвращает информацию об игроке)</code></summary>
 
 ##### Parameters
 
 > | name      |  type     | data type               | description                                                           |
 > |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
-> | api-key   |  required | JSON                    | API-key                                                               |
+> | login     |  required | QUERY                   | Логин аккаунта                                                        |
+> | api-key   |  required | POST                    | API-key                                                               |
 
 
 ##### Responses
