@@ -21,7 +21,12 @@ _**Используйте REST API для получения информаци�
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `201`         | `text/plain;charset=UTF-8`        | `{"ip":"127.0.0.1", "port":7777}`                                   |
+> | `201`         | `application/json`                | `{"ip":"127.0.0.1", "port":7777}`                                   |
+> | `400`         | `application/json`                | `{"error":"Invalid request method. Required POST."}`                |
+> | `400`         | `application/json`                | `{"error":"API-key isnt passed. Check it."}`                        |
+> | `400`         | `application/json`                | `{"error":"Passed API-key isnt exists."}`                           |
+> | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
+> | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
 
 ##### Example cURL
 
@@ -48,7 +53,12 @@ _**Используйте REST API для получения информаци�
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `201`         | `text/plain;charset=UTF-8`        | `{"ip":"127.0.0.1", "port":7777}`                                   |
+> | `201`         | `application/json`                | `{"ip":"127.0.0.1", "port":7777}`                                   |
+> | `400`         | `application/json`                | `{"error":"Invalid request method. Required POST."}`                |
+> | `400`         | `application/json`                | `{"error":"API-key isnt passed. Check it."}`                        |
+> | `400`         | `application/json`                | `{"error":"Passed API-key isnt exists."}`                           |
+> | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
+> | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
 
 ##### Example cURL
 
