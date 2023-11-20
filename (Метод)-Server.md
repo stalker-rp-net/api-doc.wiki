@@ -14,7 +14,7 @@ _**Используйте REST API для получения информаци�
 
 > | name      |  type     | data type               | description                                                           |
 > |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
-> | None      |  required | object (JSON or YAML)   | N/A  |
+> | api-key   |  required | POST                    | API-key                                                               |
 
 
 ##### Responses
@@ -45,7 +45,7 @@ _**Используйте REST API для получения информаци�
 
 > | name      |  type     | data type               | description                                                           |
 > |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
-> | None      |  required | object (JSON or YAML)   | N/A  |
+> | api-key   |  required | POST                    | API-key                                                               |
 
 
 ##### Responses
