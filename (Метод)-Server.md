@@ -8,7 +8,7 @@ _**Используйте REST API для получения информаци�
 #### Get main server IP
 
 <details>
- <summary><code>GET</code> <code><b>/v1/server/ip</b></code> <code>(Возвращает IP основного сервера)</code></summary>
+ <summary><code>POST</code> <code><b>/v1/server/ip</b></code> <code>(Возвращает IP основного сервера)</code></summary>
 
 ##### Parameters
 
@@ -39,7 +39,7 @@ _**Используйте REST API для получения информаци�
 #### Get test server IP
 
 <details>
- <summary><code>GET</code> <code><b>/v1/server/ip2</b></code> <code>(Возвращает IP тестового сервера)</code></summary>
+ <summary><code>POST</code> <code><b>/v1/server/ip2</b></code> <code>(Возвращает IP тестового сервера)</code></summary>
 
 ##### Parameters
 
