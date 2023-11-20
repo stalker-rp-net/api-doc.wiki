@@ -26,7 +26,6 @@ _**Используйте REST API для получения информаци�
 > | `400`         | `application/json`                | `{"error":"API-key isnt passed. Check it."}`                        |
 > | `400`         | `application/json`                | `{"error":"Passed API-key isnt exists."}`                           |
 > | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
-> | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
 
 ##### Example cURL
 
@@ -57,7 +56,6 @@ _**Используйте REST API для получения информаци�
 > | `400`         | `application/json`                | `{"error":"Invalid request method. Required POST."}`                |
 > | `400`         | `application/json`                | `{"error":"API-key isnt passed. Check it."}`                        |
 > | `400`         | `application/json`                | `{"error":"Passed API-key isnt exists."}`                           |
-> | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
 > | `400`         | `application/json`                | `{"error":"Passed API-key is expired."}`                            |
 
 ##### Example cURL
