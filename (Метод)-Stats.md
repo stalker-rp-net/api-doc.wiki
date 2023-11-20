@@ -21,12 +21,12 @@ _**Используйте REST API для получения актуально�
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `201`         | `text/plain;charset=UTF-8`        | `{"players":0, "maxplayers":100}`                                   |
+> | `201`         | `application/json`                | `{"players":0, "maxplayers":100}`                                   |
 
 ##### Example cURL
 
 > ```javascript
->  curl -X POST -H "Content-Type: application/json" --data @post.json https://api.stalker-rp.net/v1/stats/
+>  curl -X GET -H "Content-Type: application/json" https://api.stalker-rp.net/v1/stats/
 > ```
 
 </details>
