@@ -21,12 +21,12 @@ _**Используйте REST API для получения информаци�
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `201`         | `text/plain;charset=UTF-8`        | `{"version":"0.206"}`                                               |
+> | `201`         | `application/json`                | `{"version":"0.206"}`                                               |
 
 ##### Example cURL
 
 > ```javascript
->  curl -X POST -H "Content-Type: application/json" --data @post.json https://api.stalker-rp.net/v1/launcher/version/
+>  curl -X GET -H "Content-Type: application/json" https://api.stalker-rp.net/v1/launcher/version/
 > ```
 
 </details>
@@ -48,12 +48,12 @@ _**Используйте REST API для получения информаци�
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `201`         | `text/plain;charset=UTF-8`        | `{"big_title":"blablabla", ... and more}`                           |
+> | `201`         | `application/json`                | `{"big_title":"blablabla", ... and more}`                           |
 
 ##### Example cURL
 
 > ```javascript
->  curl -X POST -H "Content-Type: application/json" --data @post.json https://api.stalker-rp.net/v1/launcher/info/
+>  curl -X GET -H "Content-Type: application/json" https://api.stalker-rp.net/v1/launcher/info/
 > ```
 
 </details>
